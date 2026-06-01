@@ -1,9 +1,9 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Home from "./Pages/Home";
-import Books from "./Pages/Books";
-import AddBook from "./Pages/AddBook";
-import Contact from "./Pages/Contact";
+import Home from "./pages/Home";
+import Books from "./pages/Books";
+import AddBook from "./pages/AddBook";
+import Contact from "./pages/Contact";
 
 import Navbar from "./components/Navbar";
 
